@@ -66,7 +66,14 @@ Security settings protect your data from harm, theft, and unauthorized use.<sup>
 ![Disabled](https://raw.githubusercontent.com/yokoffing/NextDNS-Config/main/icons/disabled.svg) Block Data Drop Services
 
 ## DNS Payload Delivery
-![Enabled](https://raw.githubusercontent.com/yokoffing/NextDNS-Config/main/icons/enabled.svg) Disrupt DNS Payload Delivery
+
+> [!WARNING]
+> Enabling this [intentionally](https://help.nextdns.io/t/y4yjcxg?r=35yjcmz) breaks
+> [Encrypted Client Hello (ECH)](https://support.mozilla.org/en-US/kb/understand-encrypted-client-hello),
+> making it easier for eavesdroppers like your Internet Service Provider (ISP)
+> to know which websites you visit.
+
+![Disabled](https://raw.githubusercontent.com/yokoffing/NextDNS-Config/main/icons/disabled.svg) Disrupt DNS Payload Delivery
 
 ## Local Network Addresses <sup><sup>[1](https://help.nextdns.io/t/35hmval/what-is-dns-rebinding-protection) [2](https://www.reddit.com/r/nextdns/comments/t0ne8r/does_dns_rebinding_protection_block_remote_access/?context=3)</sup></sup>
 aka DNS Rebinding Protection
